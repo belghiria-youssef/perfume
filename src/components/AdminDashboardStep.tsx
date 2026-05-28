@@ -17,7 +17,7 @@ interface PerfumeItem {
   pyramid_base?: string[];
 }
 
-const API_BASE = "http://localhost:8000/api";
+const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:8000/api";
 const LIMIT = 30;
 
 const EMPTY_FORM = {
